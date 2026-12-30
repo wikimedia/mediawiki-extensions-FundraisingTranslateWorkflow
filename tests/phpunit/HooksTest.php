@@ -3,9 +3,9 @@
 namespace FundraisingTranslateWorkflow\Tests;
 
 use MediaWiki\Api\ApiUsageException;
+use MediaWiki\Extension\Translate\MessageGroups\WikiMessageGroup;
 use MediaWiki\Registration\ExtensionRegistry;
 use MediaWiki\Tests\Api\ApiTestCase;
-use WikiMessageGroup;
 
 /**
  * @coversDefaultClass FundraisingTranslateWorkflow\TranslateHooks
